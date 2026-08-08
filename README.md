@@ -21,6 +21,41 @@ By the end of this course, students will be able to:
 
 ---
 
+## 🗓️ Session Distribution (2-Hour Sessions)
+
+> **Total Duration:** ~40 hours | **20 sessions** × 2 hours each
+
+| Session | Module | Topics Covered | Focus |
+|:-------:|--------|---------------|-------|
+| **1** | Module 1 | 1.1 Introduction to AI Agents & Workflows, 1.2 LLM Fundamentals | Concepts & AI landscape |
+| **2** | Module 1 → 2 | 1.3 Prompt Engineering, 1.4 LangChain Core Concepts | Hands-on prompts & LangChain setup |
+| **3** | Module 2 | 2.1 What is LangGraph?, 2.2 Your First Graph | First graph-based workflow |
+| **4** | Module 2 | 2.3 Conditional Routing, 2.4 Cycles & Loops | Decision trees & iterative agents |
+| **5** | Module 3 | 3.1 Understanding Graph State, 3.2 Reducers & Message Handling | State schemas & reducers |
+| **6** | Module 3 | 3.3 Checkpointing & Persistence, 3.4 Long-Term Memory | Memory systems & hands-on chatbot |
+| **7** | Module 4 | 4.1 Defining Tools, 4.2 Binding Tools to LLMs | Tool creation & binding |
+| **8** | Module 4 | 4.3 Built-in & Custom Tool Libraries, 4.4 The ReAct Agent Pattern | ReAct agent & research assistant |
+| **9** | Module 5 | 5.1 Why Human-in-the-Loop?, 5.2 Breakpoints & Interrupts | HITL concepts & breakpoints |
+| **10** | Module 5 | 5.3 State Editing & Correction, 5.4 Approval Workflows | Approval gates & hands-on project |
+| **11** | Module 6 | 6.1 RAG Fundamentals, 6.2 Basic RAG Pipeline | Embeddings, vector stores & basic RAG |
+| **12** | Module 6 | 6.3 Agentic RAG with LangGraph | Adaptive & corrective RAG |
+| **13** | Module 6 | 6.4 Advanced RAG Patterns | Multi-hop reasoning & hands-on Q&A agent |
+| **14** | Module 7 | 7.1 Why Multi-Agent?, 7.2 Supervisor Pattern | Multi-agent concepts & supervisor |
+| **15** | Module 7 | 7.3 Hierarchical & Nested Agents | Sub-graphs & nested workflows |
+| **16** | Module 7 | 7.4 Swarm & Collaborative Patterns | Agent handoffs & collaborative blog post project |
+| **17** | Module 8 | 8.1 Streaming, 8.2 Observability with LangSmith | Real-time streaming & tracing |
+| **18** | Module 8 → 9 | 8.3 Evaluation & Testing, 9.1 LangGraph Platform | Testing pipelines & platform deployment |
+| **19** | Module 9 | 9.2 Self-Hosting & Infrastructure, 9.3 Security & Best Practices | Docker, scaling & security |
+| **20** | Module 10 | 10.1 Capstone Project — Part 1: Architecture, Research & Writing Agents | Capstone kickoff & core agents |
+
+> [!NOTE]
+> **Session 20 covers the capstone kickoff.** The capstone project (Module 10) is estimated at **~6 hours total**, so plan for **3 additional self-paced sessions** (Sessions 21–23) to complete the full project including the Review Agent, Human Reviewer integration, testing, and documentation.
+
+> [!TIP]
+> **Recommended pace:** 2–3 sessions per week for a **7–10 week** completion timeline. Modules 6 (RAG) and 7 (Multi-Agent) are the most intensive — consider spacing them out with review days.
+
+---
+
 ## 📚 Curriculum Breakdown
 
 ### 🔹 Module 1: Foundations — LLMs, Prompts & LangChain Basics
